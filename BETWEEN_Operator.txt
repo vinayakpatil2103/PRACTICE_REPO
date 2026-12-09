@@ -1,0 +1,13 @@
+SELECT * FROM employees2;
+
+SELECT * FROM employees2
+WHERE age>18 AND salary>69999;
+
+SELECT * FROM employees2
+WHERE salary BETWEEN 70000 AND 90000;
+
+SELECT * FROM employees2
+WHERE first_name LIKE '%g%';
+
+SELECT * FROM employees2
+WHERE department IN ('Marketing','HR','IT');
